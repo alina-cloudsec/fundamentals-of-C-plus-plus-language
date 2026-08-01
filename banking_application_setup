@@ -1,0 +1,75 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    char accountType;
+    double balance; 
+
+    cout << "Select Account Type:\n";
+    cout << " 'S' - Savings\n";
+    cout << " 'C' - Current\n";
+    cout << " 'B' - Business\n";
+
+    cout << "Enter (S, C, or B): ";
+    cin >> accountType;
+
+    cout << "Enter your current balance: $";
+    cin >> balance;
+
+    switch (accountType) 
+{
+        case 'S':
+        case 's':
+            cout << "\nAccount Type: Savings\n";
+            if (balance >= 5000) 
+            {
+                cout << "Monthly Maintenance Fee: $0.00 (Waived for high balance)\n";
+            } 
+            else if (balance >= 1000) 
+            {
+                cout << "Monthly Maintenance Fee: $5.00\n";
+            } 
+             else 
+            {
+                cout << "Monthly Maintenance Fee: $10.00\n";
+            }
+            break;
+
+        case 'C':
+        case 'c':
+            cout << "\nAccount Type: Current\n";
+            if (balance >= 10000) 
+            {
+                cout << "Monthly Maintenance Fee: $0.00\n";
+            } 
+             else if (balance >= 3000) 
+            {
+                cout << "Monthly Maintenance Fee: $8.00\n";
+            }
+             else 
+            {
+                cout << "Monthly Maintenance Fee: $15.00\n";
+            }
+            break;
+
+        case 'B':
+        case 'b':
+            cout << "\nAccount Type: Business\n";
+            if (balance >= 25000) 
+            {
+                cout << "Monthly Maintenance Fee: $0.00\n";
+            } 
+             else if (balance >= 10000) 
+            {
+                cout << "Monthly Maintenance Fee: $20.00\n";
+            } 
+             else 
+            {
+                cout << "Monthly Maintenance Fee: $35.00\n";
+            }
+            break;
+
+        default:
+            cout << "\nInvalid account type selected. Please choose S, C, or B.\n";
+    }
+}
