@@ -1,0 +1,73 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    int n,i,j,extra_var;
+    char operation;
+    cout << "\nWhat operation you want to do?\n";
+    cout << "Press 'A' for Ascending \n";
+    cout << "Press 'D' for Descending \n";
+    cout << "Enter your choice: ";
+    cin >> operation;
+
+    cout << "How many numbers do you want to enter? ";
+    cin >> n;
+    cout << "Enter " << n << " numbers: \n";
+    for (i = 0; i < n; i++) 
+    {
+        cout << "Enter number " << i + 1 << ": ";
+        cin >> arr[i]; 
+    }
+
+ if (operation == 'A' || operation == 'a') 
+  {
+        for (i = 0; i < n; i++) 
+         {
+            for (j = i + 1; j < n; j++) 
+             {
+                if (arr[i] > arr[j]) 
+                  {
+                    extra_var = arr[i];
+                    arr[i] = arr[j];
+                    arr[j] = extra_var;
+                   }
+              }
+           }
+        cout << "\n Numbers in Ascending Order: ";
+        for (i = 0; i < n; i++) 
+        {
+            cout << arr[i] << ", ";
+        }
+        cout << "\n";
+    }
+
+  else if (choice == 'D' || choice == 'd') 
+    {
+        for (i = 0; i < n; i++) 
+          {
+            for (j = i + 1; j < n; j++) 
+             {
+                if (arr[i] < arr[j]) 
+                  {
+                    extra_var = arr[i];
+                    arr[i] = arr[j];
+                    arr[j] = extra_var;
+                   }
+             }
+          }
+         cout << "\nArranged numbers in Descending Order: ";
+        for (i = 0; i < n; i++) 
+         {
+            cout << arr[i] << ", ";
+        }
+        cout << "\n";
+    } 
+
+   else 
+    {
+        cout << "\nSORRY! Please enter A or D.\n";
+    }
+}
+
+
+
