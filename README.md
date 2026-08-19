@@ -65,6 +65,30 @@ it, so nothing can overflow.
 
 ---
 
+## Where Go is used
+
+Go is used a lot in cloud and cybersecurity tools today. Here is where
+it shows up the most:
+
+- **Cloud infrastructure tools** — Kubernetes, Docker, and Meshery are
+  all built using Go. Most tools that manage cloud servers and
+  containers are written in Go.
+- **Command line tools** — Go is a common choice for building CLI
+  tools, because it compiles into one single file that runs fast and
+  does not need extra software installed to work.
+- **Network and security tools** — Many modern security scanners and
+  network tools are written in Go, because it handles many tasks at
+  once well, which matters when checking lots of servers or
+  connections quickly.
+- **Backend servers** — Go is also used to build the backend of many
+  websites and apps, because it is fast and simple to read.
+
+Mostly, Go is used for building tools, not for writing malware or
+attacking systems. It is the language of the people who build and
+protect cloud systems, which is exactly why I am learning it.
+
+---
+
 ## Status
 
 I do not add new files here often anymore. But this stays as my base,
